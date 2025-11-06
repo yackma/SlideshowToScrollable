@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">SlideshowToScrollable</string>
+    <string name="food1">Burger and Fries</string>
+    <string name="food2">Sushi</string>
+    <string name="food3">Pancakes</string>
+    <string name="food4">Pizza</string>
+    <string name="food5">Steak</string>
+    <string name="food6">Cake</string>
+    <string name="food7">Eggs and Bacon</string>
+    <string name="food8">Pasta</string>
+    <string name="food9">Salad</string>
+    <string name="food10">Fried Chicken</string>
+
+</resources>
